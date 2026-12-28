@@ -1,6 +1,6 @@
 # PRAXO-CORE for JavaScript
 
-PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. JavaScript consumes the TypeScript Core build. This is a sample, not an independent contract implementation. Sample source version `0.9.0` is bound to `SPEC_VERSION` `0.4.0` and `typescript/v0.27.0`; no separate package is published.
+PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. JavaScript consumes the TypeScript Core build. This is a sample, not an independent contract implementation. Sample source version `0.9.0` is bound to `SPEC_VERSION` `0.4.0` and `typescript/v0.28.0`; no separate package is published.
 
 ## At a glance
 
