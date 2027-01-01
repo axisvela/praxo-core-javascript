@@ -13,7 +13,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Host documentation | https://axisvela.github.io/praxo-core/languages/typescript/ |
 | Sample source tag | [`javascript/v0.9.0`](https://github.com/axisvela/praxo-core/tree/javascript/v0.9.0) |
 | Current sample version | `0.9.0` |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Registry publication | not published (sample only) |
 | Documentation | https://axisvela.github.io/praxo-core/languages/javascript/ |
 | License | MIT |
